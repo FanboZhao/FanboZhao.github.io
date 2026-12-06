@@ -34,13 +34,13 @@
         <span class="eyebrow"><span class="tiny-star" aria-hidden="true">✧</span> A LITTLE LETTER, A LOT OF LOVE</span>
         <h1 id="write-title">把喜欢，写进<br><em>瑶瑶</em>的二十岁。</h1>
         <p class="hero-intro">12 月 7 日，属于她的 20 岁。<br>邀请你留下一句祝福，或一段只属于你们的回忆。</p>
-        <div class="hero-illustration" role="img" aria-label="粉色生日蛋糕，身旁飘着朋友们的祝福">
-          <span class="floating-note note-a">愿你自由，也被爱。<i>♡</i></span><span class="floating-note note-b">二十岁，万事可期。<i>✧</i></span>
+        <div class="hero-illustration" role="img" aria-label="瑶瑶的二十岁粉色生日蛋糕">
+          <span id="hero-note-a" class="floating-note note-a" hidden></span><span id="hero-note-b" class="floating-note note-b" hidden></span>
           <div class="hero-cake"><div class="hero-candles"><b>2</b><b>0</b></div><div class="cake-tier cake-upper"><i></i><span>♡ ♡ ♡</span><b class="cherry ch-a"></b><b class="cherry ch-b"></b></div><div class="cake-tier cake-lower"><i></i><span>YAOYAO</span></div><div class="cake-plate"></div><span class="cake-bow">୨୧</span></div>
-          <span class="floating-note note-c">下一场旅行，还一起。<i>✿</i></span><span class="floating-note note-d">生日快乐呀，瑶瑶！<i>♡</i></span>
+          <span id="hero-note-c" class="floating-note note-c" hidden></span><span id="hero-note-d" class="floating-note note-d" hidden></span>
           <span class="illustration-caption">愿所有美好，都与你有关</span>
         </div>
-        <button class="text-button" id="sample-button" type="button">看看祝福环绕的海报效果 <span aria-hidden="true">✧</span></button>
+        <button class="text-button" id="view-poster" type="button">看看当前的生日海报 <span aria-hidden="true">✧</span></button>
       </div>
       <div class="letter-form-wrap">
         <div class="envelope-edge" aria-hidden="true"></div>
@@ -67,13 +67,12 @@
       <div id="receipt" class="receipt" hidden><span aria-hidden="true">✿</span><div><h2>你的祝福，已经收好啦。</h2><p>它已加入大家的来信，也成为蛋糕旁的一份心意。</p></div><button type="button" class="text-button" id="receipt-close" aria-label="收起提交回执">收起</button></div>
       <div class="garden-toolbar"><span id="garden-mode">朋友们的生日来信</span><div><button class="text-button" type="button" id="refresh-button">刷新来信</button><a class="secondary-button" href="#poster">看看生日海报</a></div></div>
       <div id="letters" class="letters-grid" aria-live="polite"></div>
-      <button class="secondary-button load-more" id="load-more" type="button" hidden>加载更多祝福</button>
       <div id="empty-garden" class="empty-state" hidden><span aria-hidden="true">୨୧</span><h2>第一封生日来信，等你开启。</h2><p>让你的祝福，成为瑶瑶二十岁的第一朵花。</p><a href="#write" class="primary-button">给瑶瑶写祝福</a></div>
       <p id="garden-error" class="error-message" role="status"></p>
     </section>
     <section id="poster-view" class="view" aria-labelledby="poster-title" hidden>
       <header class="section-heading"><span class="eyebrow">ALL YOUR LOVE, IN ONE PICTURE</span><h1 id="poster-title">被很多很多<em>爱包围</em></h1><p>一个蛋糕，许多祝福。把这一岁的心意收藏起来。</p></header>
-      <div class="poster-layout"><div class="poster-frame"><canvas id="poster" width="1200" height="1800" aria-label="瑶瑶20岁生日祝福海报，中央粉色蛋糕，朋友留言环绕">你的浏览器不支持海报绘制，请使用较新的浏览器。</canvas></div><aside class="poster-actions"><span class="eyebrow">HAPPY 20TH BIRTHDAY</span><h2>瑶瑶，<br>许一个愿吧。</h2><p>愿每一句祝福，<br>都轻轻落在你身边。</p><div class="poster-divider"></div><div id="sample-notice" class="sample-notice" hidden>正在看示例海报，图中姓名和祝福仅用于展示效果。<button type="button" class="text-button" id="exit-sample">切回真实祝福</button></div><p id="poster-count" class="poster-count"></p><div class="poster-pagination"><button class="secondary-button" type="button" id="previous-poster" aria-label="上一张海报">上一张</button><span id="poster-page">1 / 1</span><button class="secondary-button" type="button" id="next-poster" aria-label="下一张海报">下一张</button></div><button class="primary-button" type="button" id="save-poster">保存这张生日海报</button><button class="secondary-button" type="button" id="copy-link">复制祝福链接</button><p class="input-note">生成清晰图片后，可长按保存，再发到朋友圈。每张最多容纳 18 份心意，更多祝福会分成多张。</p><p id="poster-status" role="status" class="form-status"></p><a href="#garden" class="text-button">去读完整的生日来信</a></aside></div>
+      <div class="poster-layout"><div class="poster-frame"><canvas id="poster" width="1200" height="1800" aria-label="瑶瑶20岁生日祝福海报，中央粉色蛋糕，朋友留言环绕">你的浏览器不支持海报绘制，请使用较新的浏览器。</canvas></div><aside class="poster-actions"><span class="eyebrow">HAPPY 20TH BIRTHDAY</span><h2>瑶瑶，<br>许一个愿吧。</h2><p>愿每一句祝福，<br>都轻轻落在你身边。</p><div class="poster-divider"></div><p id="poster-count" class="poster-count"></p><div class="poster-pagination"><button class="secondary-button" type="button" id="previous-poster" aria-label="上一张海报">上一张</button><span id="poster-page">1 / 1</span><button class="secondary-button" type="button" id="next-poster" aria-label="下一张海报">下一张</button></div><button class="primary-button" type="button" id="save-poster">保存这张生日海报</button><button class="secondary-button" type="button" id="copy-link">复制祝福链接</button><p class="input-note">生成清晰图片后，可长按保存，再发到朋友圈。只展示朋友实际提交的祝福，每 15 秒自动更新；每张最多 18 份，更多祝福自动分成多张。</p><p id="poster-status" role="status" class="form-status"></p><a href="#garden" class="text-button">去读完整的生日来信</a></aside></div>
     </section>
   </main>
   <footer class="site-footer"><span aria-hidden="true">✧</span><p>写给瑶瑶的二十岁</p><span>DECEMBER 7 · WITH ALL OUR LOVE</span></footer>
@@ -82,15 +81,8 @@
 const API_ORIGIN = document.querySelector('meta[name="birthday-api-origin"]')?.content || '';
 const SHARE_URL = 'https://zhaofanbo.com/yaoyao/#write';
 const VERIFY_ONLY = new URLSearchParams(location.search).get('verify') === '1';
-const state = { wishes: [], total: 0, cursor: null, loaded: false, sample: false, page: 0, loading: false };
-const sampleWishes = [
- ['小林','愿你永远自由，永远热烈。'],['阿悦','二十岁，万事皆可期待。'],['小鱼','每天都有好多小开心！'],
- ['饭搭子','下一场旅行，我们还一起！'],['小陈','做自己喜欢的事，成为喜欢的自己。'],['圆圆','愿你的愿望，一个一个实现。'],
- ['室友们','记得按时吃饭，也记得想我们。'],['小满','新的一岁，继续闪闪发光。'],['糖糖','快乐不止今天，还有往后每天。'],
- ['老朋友','愿你有勇气出发，也有人等你回家。'],['七七','一起长大，也一起变可爱。'],['安安','所有美好的事，都慢慢奔向你。'],
- ['小鹿','要多见面，也要多拍照片。'],['可可','你值得被喜欢，也值得被珍惜。'],['舟舟','烦恼少一点，好运多一点。'],
- ['阿宁','二十岁的风，吹向更远的地方。'],['朋友们','慢慢来，我们一直都在。'],['小夏','生日快乐，我们的瑶瑶！']
-].map(([name, message], index) => ({ id: `sample-${index}`, name, message, excerpt: message, createdAt: Date.now() }));
+const state = { wishes: [], total: 0, loaded: false, page: 0 };
+let wishesRequest;
 
 function tell(id, message) { $(id).textContent = message; }
 function storeGet(key) { try { return localStorage.getItem(key); } catch { return null; } }
@@ -128,32 +120,43 @@ function renderLetters() {
   footer.append(name,date);article.append(top,p,footer);container.append(article);
  }
  $('empty-garden').hidden=state.wishes.length>0||!state.loaded;
- $('load-more').hidden=!state.cursor;
+ for(const [index,id] of ['hero-note-a','hero-note-b','hero-note-c','hero-note-d'].entries()) {
+  const note=$(id),wish=state.wishes[index];note.hidden=!wish;
+  note.textContent=wish?(wish.excerpt||wish.message):'';
+ }
  tell('nav-count', state.total ? String(state.total) : '');
  tell('garden-summary', state.total ? `已经收到 ${state.total} 份心意，每一句都值得被珍藏。` : '每一份心意，都在这里慢慢开花。');
  tell('garden-mode',state.total>state.wishes.length?`已展示 ${state.wishes.length} / ${state.total} 份来信`:'朋友们的生日来信');
 }
-async function loadWishes(append=false) {
- if(state.loading) return;
- state.loading=true;$('refresh-button').disabled=true;$('load-more').disabled=true;tell('garden-error','');
- try {
-  const data=await request('/api/wishes'+(append&&state.cursor?'?cursor='+encodeURIComponent(state.cursor):''));
-  state.wishes=append?[...state.wishes,...data.wishes]:data.wishes;
-  state.total=data.total;state.cursor=data.nextCursor;state.loaded=true;state.page=0;
-  renderLetters();drawPoster();
- } catch(error) { tell('garden-error',error.message);tell('poster-status','暂时无法读取最新祝福，可以稍后刷新。'); }
- finally{state.loading=false;$('refresh-button').disabled=false;$('load-more').disabled=false;}
+function loadWishes({background=false}={}) {
+ if(wishesRequest)return wishesRequest;
+ $('refresh-button').disabled=true;tell('garden-error','');
+ wishesRequest=(async()=>{
+  try {
+   const wishes=[],seen=new Set();let cursor=null,total=0;
+   do {
+    const data=await request('/api/wishes'+(cursor?'?cursor='+encodeURIComponent(cursor):''));
+    wishes.push(...data.wishes);total=data.total;cursor=data.nextCursor;
+    if(cursor&&seen.has(cursor))throw new Error('祝福读取暂时中断，请稍后刷新。');
+    if(cursor)seen.add(cursor);
+   }while(cursor);
+   state.wishes=[...new Map(wishes.map(wish=>[wish.id,wish])).values()];
+   state.total=total;state.loaded=true;if(!background)state.page=0;
+   tell('poster-status','');renderLetters();drawPoster();return true;
+  } catch(error) { tell('garden-error',error.message);tell('poster-status','暂时无法读取最新祝福，请稍后重试。');return false; }
+  finally{$('refresh-button').disabled=false;}
+ })().finally(()=>{wishesRequest=null;});
+ return wishesRequest;
 }
 async function route() {
  const name=['write','garden','poster'].includes(location.hash.slice(1))?location.hash.slice(1):'write';
  for(const n of ['write','garden','poster']) $(n+'-view').hidden=n!==name;
  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+name?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
- if(name!=='write'&&!state.loaded&&!state.loading) await loadWishes();
+ if(name!=='write') await loadWishes({background:true});
  if(name==='poster') drawPoster();
 }
 window.addEventListener('hashchange',()=>{route();window.scrollTo({top:0,behavior:'instant'});});
 $('refresh-button').addEventListener('click',()=>loadWishes());
-$('load-more').addEventListener('click',()=>loadWishes(true));
 $('receipt-close').addEventListener('click',()=>{$('receipt').hidden=true;});
 
 $('wish-form').addEventListener('submit',async event=>{
@@ -170,7 +173,7 @@ $('wish-form').addEventListener('submit',async event=>{
    if(!result.verification)throw new Error('未能确认完整验证结果。');
    storeRemove('yaoyao-pending');tell('form-status','线上保存、读取与清理均已通过；没有增加真实留言。');return;
   }
-  state.sample=false;storeRemove('yaoyao-draft');storeRemove('yaoyao-pending');$('wish-form').reset();counter();tell('form-status','');
+  storeRemove('yaoyao-draft');storeRemove('yaoyao-pending');$('wish-form').reset();counter();tell('form-status','');
   await loadWishes();$('receipt').hidden=false;location.hash='garden';
  }catch(error){tell('form-status',error.message+' 你的文字还在，可以重试。');}
  finally{$('submit-button').disabled=false;}
@@ -202,7 +205,7 @@ function cake(){
 function wishCard(wish,col,row,index){const x=60+col*370,y=334+row*171;const rotations=[-4,2,4,3,-3,-4,-3,4,2,-2,-4,3,4,-2,-4,-3,2,4];ctx.save();ctx.translate(x+170,y+74);ctx.rotate(rotations[index]*Math.PI/180);const paper=index%3!==1;if(paper){ctx.fillStyle=index%4===0?'#fffaf6':'#fff6f5';ctx.strokeStyle='#e8cbd6';ctx.lineWidth=1.5;rounded(-164,-73,328,146,34);ctx.fill();ctx.stroke();}ctx.font=`28px ${titleFont}`;const wrapped=lines(wish.excerpt||wish.message,280,3);const startY=wrapped.length===3?-42:wrapped.length===2?-26:-8;for(let i=0;i<wrapped.length;i++)text(wrapped[i],0,startY+i*36,28,'#795064');ctx.font=`20px ${serif}`;const name=lines(wish.name,260,1)[0]||'';text('— '+name,0,55,20,'#a4778c',serif);ctx.restore();}
 function drawPoster(){
  if(!ctx)return;
- const wishes=state.sample?sampleWishes:state.wishes;const pages=Math.max(1,Math.ceil(wishes.length/18));state.page=Math.min(state.page,pages-1);const current=wishes.slice(state.page*18,state.page*18+18);
+ const wishes=state.wishes;const pages=Math.max(1,Math.ceil(wishes.length/18));state.page=Math.min(state.page,pages-1);const current=wishes.slice(state.page*18,state.page*18+18);
  ctx.clearRect(0,0,1200,1800);const bg=ctx.createRadialGradient(600,880,100,600,880,1100);bg.addColorStop(0,'#fffaf0');bg.addColorStop(.45,'#fff3ef');bg.addColorStop(1,'#f4d8e5');ctx.fillStyle=bg;ctx.fillRect(0,0,1200,1800);
  // Light confetti is deterministic, so the downloaded image never shifts.
  for(let i=0;i<58;i++){const x=(i*197+43)%1200,y=(i*263+77)%1800;if(i%4===0)star(x,y,4,'#ddafbd77');else ellipse(x,y,1.7,1.7,'#d5a5b966');}
@@ -210,28 +213,31 @@ function drawPoster(){
  text('A DAY FILLED WITH LOVE',600,137,22,'#9e7687','Georgia,serif');text('瑶瑶的二十岁',600,213,76,'#a54e6c');text('D E C E M B E R   7',600,278,22,'#a27186','Georgia,serif');
  const slots=[];for(let row=0;row<7;row++)for(let col=0;col<3;col++)if(!(col===1&&row>=2&&row<=4))slots.push([col,row]);
  current.forEach((w,i)=>wishCard(w,...slots[i],i));cake();
- if(!current.length){text('第一份祝福，等你开启。',600,450,37,'#a46b82');text('把想对她说的话，轻轻写下来。',600,505,24,'#b18a9a',serif);}
  ctx.strokeStyle='#dfbbc9';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(125,1583);ctx.lineTo(1075,1583);ctx.stroke();bow(600,1615,.72);text('被很多很多爱包围的 20 岁',600,1690,36,'#9f526f');
- const footer=state.sample?'示例海报 · 图中祝福仅用于效果展示':`${state.total} 份生日心意${pages>1?' · 第 '+(state.page+1)+' / '+pages+' 张':''} · HAPPY 20TH BIRTHDAY`;
- text(footer,600,1753,19,'#a17a8b',state.sample?serif:'Georgia, '+serif);
- $('sample-notice').hidden=!state.sample;tell('poster-page',`${state.page+1} / ${pages}`);tell('poster-count',state.sample?'18 份示例祝福环绕蛋糕':state.total?`已收到 ${state.total} 份祝福，当前已载入 ${state.wishes.length} 份。`:'第一份真实祝福，正在路上。');
+ const footer=`${state.total} 份生日心意${pages>1?' · 第 '+(state.page+1)+' / '+pages+' 张':''} · HAPPY 20TH BIRTHDAY`;
+ text(footer,600,1753,19,'#a17a8b','Georgia, '+serif);
+ tell('poster-page',`${state.page+1} / ${pages}`);tell('poster-count',!state.loaded?'正在读取真实祝福……':state.total?`已收到 ${state.total} 份祝福，当前已载入 ${state.wishes.length} 份。`:'还没有收到祝福，蛋糕周围先留白，等大家的心意慢慢填满。');
  $('previous-poster').disabled=state.page===0;$('next-poster').disabled=state.page>=pages-1;
- if(!state.sample&&state.cursor){tell('poster-status','还有祝福未载入，请到祝福花园点击“加载更多祝福”，再生成后续海报。');}else if($('poster-status').textContent.startsWith('还有祝福'))tell('poster-status','');
 }
-$('sample-button').addEventListener('click',()=>{state.sample=true;state.page=0;location.hash='poster';drawPoster();});
-$('exit-sample').addEventListener('click',()=>{state.sample=false;state.page=0;drawPoster();});
+$('view-poster').addEventListener('click',()=>{location.hash='poster';});
 $('previous-poster').addEventListener('click',()=>{state.page=Math.max(0,state.page-1);drawPoster();});
 $('next-poster').addEventListener('click',()=>{state.page++;drawPoster();});
 let imageUrl;
 async function waitFonts(){if(!document.fonts)return;await Promise.race([Promise.all([document.fonts.load('40px "ZCOOL XiaoWei"','瑶瑶的二十岁'),document.fonts.load('28px "Noto Serif SC"','生日快乐')]).catch(()=>{}),new Promise(resolve=>setTimeout(resolve,3500))]);}
 $('save-poster').addEventListener('click',async()=>{
  $('save-poster').disabled=true;tell('poster-status','正在生成高清图片……');
- try{await waitFonts();drawPoster();const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));if(!blob)throw new Error('图片生成失败，请再试一次。');if(imageUrl)URL.revokeObjectURL(imageUrl);imageUrl=URL.createObjectURL(blob);$('export-image').src=imageUrl;$('download-image').href=imageUrl;$('download-image').download=`瑶瑶的二十岁${state.sample?'·示例':''}·${state.page+1}.png`;$('save-dialog').showModal();tell('poster-status','高清图片已生成，可长按图片或点击下载保存。');}catch(error){tell('poster-status',error.message||'图片生成失败，请再试一次。');}finally{$('save-poster').disabled=false;}
+ try{if(!await loadWishes({background:true}))throw new Error('未能同步最新祝福，请稍后再保存。');await waitFonts();drawPoster();const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));if(!blob)throw new Error('图片生成失败，请再试一次。');if(imageUrl)URL.revokeObjectURL(imageUrl);imageUrl=URL.createObjectURL(blob);$('export-image').src=imageUrl;$('download-image').href=imageUrl;$('download-image').download=`瑶瑶的二十岁·${state.page+1}.png`;$('save-dialog').showModal();tell('poster-status','高清图片已生成，可长按图片或点击下载保存。');}catch(error){tell('poster-status',error.message||'图片生成失败，请再试一次。');}finally{$('save-poster').disabled=false;}
 });
 $('close-save').addEventListener('click',()=>$('save-dialog').close());
 $('save-dialog').addEventListener('click',event=>{if(event.target===$('save-dialog')){const r=$('save-dialog').getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)$('save-dialog').close();}});
 $('copy-link').addEventListener('click',async()=>{const url=SHARE_URL;try{if(navigator.clipboard?.writeText)await navigator.clipboard.writeText(url);else{const el=document.createElement('textarea');el.value=url;document.body.append(el);el.select();if(!document.execCommand('copy'))throw new Error();el.remove();}tell('poster-status','链接已复制，发给朋友就可以邀请他们写祝福。');}catch{tell('poster-status','请复制浏览器地址栏中的链接，发给朋友。');}});
 if(VERIFY_ONLY){$('submit-button').textContent='验证留言连接';tell('form-status','连接验收模式：本次内容会在同一事务内写入、读取并清理，不会加入公开祝福墙。');}
+function syncVisibleWishes(){
+ if(document.visibilityState==='visible'&&!$('save-dialog').open&&['#garden','#poster'].includes(location.hash))return loadWishes({background:true});
+}
+setInterval(syncVisibleWishes,15000);
+window.addEventListener('focus',syncVisibleWishes);
+document.addEventListener('visibilitychange',syncVisibleWishes);
 route();loadWishes();drawPoster();
 if(document.fonts)document.fonts.ready.then(drawPoster);
 waitFonts().then(drawPoster);
