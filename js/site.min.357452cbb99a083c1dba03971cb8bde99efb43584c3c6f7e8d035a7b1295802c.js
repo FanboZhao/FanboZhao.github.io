@@ -1,0 +1,1 @@
+document.querySelectorAll(".language-switch a").forEach(e=>{e.addEventListener("click",()=>{e.hash=location.hash})})
