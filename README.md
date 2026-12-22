@@ -19,7 +19,7 @@ Step through a recorded flight with <kbd>←</kbd> and <kbd>→</kbd>. Compare t
 **[Knowledge Skill](https://github.com/FanboZhao/knowledge-skill)** · [Try the demo](https://zhaofanbo.com/knowledge-skill/#story) · [Sample notes](https://github.com/FanboZhao/knowledge-skill/blob/main/examples/Home.md)<br>
 Why did 80 of 100 readers drop out of a reading challenge? See how Codex links that question to a later note on survivorship bias in a local Markdown notebook.
 
-**[Petit Love · 偏爱来信](https://github.com/FanboZhao/petit-love-miniprogram)** · [Try both roles](https://zhaofanbo.com/petit-love-miniprogram/)<br>
+**[Petit Love · 偏爱来信](https://github.com/FanboZhao/PetitLove-Public)** · [Try both roles](https://zhaofanbo.com/PetitLove-Public/)<br>
 A WeChat Mini Program for two. Send “Want to take a walk tonight?” in the browser demo, then switch roles to reply. Both messages land on the same receipt.
 
 <details>
