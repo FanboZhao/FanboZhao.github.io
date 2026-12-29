@@ -1,4 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="10 10 80 80">
-  <title>Fanbo Zhao · 凡字方印</title>
-  <path fill="#4f6f52" fill-rule="evenodd" d="M28 10H72Q90 10 90 28V72Q90 90 72 90H28Q10 90 10 72V28Q10 10 28 10Z M29 29C29 48 28 63 20 73L26 78C36 65 37 49 37 29Z M41 24H68V65Q68 72 75 72H78V63H84V72Q84 81 75 81Q60 81 60 65V32H41Z M44 44L57 54L52 61L39 51Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect width="48" height="48" rx="11" fill="#101426"/>
+  <g transform="translate(4 6)" color="#ffcb99">
+      <path d="M7 23a13.05 13.05 0 1 1 24-10.1c-8.4 5.6-17 9-24 10.1Z" fill="currentColor"/>
+      <path d="M9 26.6a13 13 0 0 0 23-9.2A77 77 0 0 1 9 26.6Z" fill="currentColor"/>
+      <path d="M8.4 17.6C-14 35 31.8 18.6 37.3 9.7c1.4-2.2-1.69-2.1-6.54-1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      <path d="M4.8 3.1v2.65H2.1v1.9H4.8v2.65h1.95V7.65h2.7v-1.9h-2.7V3.1zM33 25v2h-2v2h2v2h2v-2h2v-2h-2v-2z" fill="currentColor"/>
+    </g>
+  <!-- Orbit star camp
+MIT License
+
+Copyright (c) 2026 DeskSill Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
 </svg>

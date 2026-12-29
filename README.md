@@ -11,13 +11,13 @@
 
 I’m Fanbo Zhao (赵凡博), an AI undergraduate at Fudan University. I use simulations to study how fruit flies navigate by sight and smell when trees block their view and the wind shifts a scent trail.
 
-**[ConnectomeFlight](https://github.com/FanboZhao/ConnectomeFlight-Web)** · [Replay a flight](https://zhaofanbo.com/ConnectomeFlight-Web/?task=D4&scene=2&frame=220)<br>
-Step through a recorded flight with <kbd>←</kbd> and <kbd>→</kbd>. Compare the left and right antenna readings as you follow the fly’s path from above.
+**[ConnectomeFlight](https://zhaofanbo.com/en/projects/connectomeflight/)**<br>
+To study a turn, I pause the replay just before it happens and follow the flight path frame by frame.
 
 ## Beyond research
 
-**[Knowledge Skill](https://github.com/FanboZhao/knowledge-skill)** · [Try the demo](https://zhaofanbo.com/knowledge-skill/#story) · [Sample notes](https://github.com/FanboZhao/knowledge-skill/blob/main/examples/Home.md)<br>
-Why did 80 of 100 readers drop out of a reading challenge? See how Codex links that question to a later note on survivorship bias in a local Markdown notebook.
+**[Knowledge Skill](https://zhaofanbo.com/en/about/#beyond-research)**<br>
+I use Codex to save my words in local Markdown notes. When I change my mind, I can trace the new idea back to the original note.
 
 **[Petit Love · 偏爱来信](https://github.com/FanboZhao/PetitLove)** · [Try both roles](https://zhaofanbo.com/PetitLove/)<br>
 A WeChat Mini Program for two. Send “Want to take a walk tonight?” in the browser demo, then switch roles to reply. Both messages land on the same receipt.
@@ -33,6 +33,6 @@ cd FanboZhao.github.io
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open [中文主页](http://127.0.0.1:8000/) or [English](http://127.0.0.1:8000/en/). The demos are hosted separately and require an internet connection.
+Open [中文主页](http://127.0.0.1:8000/) or [English](http://127.0.0.1:8000/en/). The Petit Love demo is hosted separately and requires an internet connection.
 
 </details>
